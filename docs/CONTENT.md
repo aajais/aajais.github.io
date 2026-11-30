@@ -59,3 +59,6 @@ Reviewed November 16, 2026. These are editorial source notes, not independent ve
 - Particle rendering capped at 30 fps with time-scaled drift to retain ambient movement.
 
 - Education: attended Delhi Public School, Vasant Kunj (user-confirmed November 29, 2026). Attendance dates and qualifications not supplied; omitted from the card.
+
+- Education years removed at user request. School logos displayed consistently; DPS official banner source: https://www.dpsvasantkunj.com/assets/images/dpsvk.png . Original artwork retained.
+- Shared navigation.js provides a persistent Back link on homepage and About using native browser history, with a homepage fallback for direct visits.

@@ -389,8 +389,8 @@ footer .built{color:var(--orange);letter-spacing:3px;text-transform:uppercase;ma
 .project-thumb.placeholder{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8f8f8f;background:linear-gradient(135deg,#0a0a0a 0%,#0f0f0f 100%)}
 
 /* Education logos */
-.edu-logo{width:28px;height:28px;object-fit:contain;margin-bottom:10px;filter:grayscale(100%) contrast(120%) brightness(1.04);opacity:.9}
-.edu-logo-iu,.edu-logo-manipal{background:transparent;padding:0;border:none}
+.edu-logo{display:block;width:180px;max-width:100%;height:64px;object-fit:contain;margin-bottom:20px;background:#fff;padding:8px}
+
 
 /* Back to top */
 .back-to-top{position:fixed;bottom:90px;right:24px;width:40px;height:40px;background:#111;border:1px solid var(--border);color:var(--orange);font-family:var(--mono);font-size:18px;cursor:pointer;z-index:1999;display:none;align-items:center;justify-content:center;transition:all .2s}
@@ -453,3 +453,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 /* Prose links remain identifiable without relying on color. */
 p a{text-decoration:underline;text-underline-offset:.18em}
 .icon{display:inline-block;width:1em;height:1em;fill:currentColor;vertical-align:-.125em;flex-shrink:0}
+
+/* Persistent navigation stays clear of the FAQ and device safe areas. */
+.persistent-back{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(24px,env(safe-area-inset-bottom));z-index:2001;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 16px;background:#111;border:1px solid var(--orange);color:var(--orange);font:500 14px var(--mono);box-shadow:0 4px 16px #0008}
+.persistent-back:hover{background:var(--orange);color:#000}
+body{padding-bottom:88px}

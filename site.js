@@ -1,7 +1,6 @@
 // Feature flags (toggle to true to show hidden sections)
 const FEATURE_FLAGS = {
   trustedBy: false,
-  educationLogos: false,
 };
 
 document.querySelectorAll('[data-feature]').forEach((el) => {

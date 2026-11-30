@@ -459,11 +459,12 @@ p a{text-decoration:underline;text-underline-offset:.18em}
 .persistent-back:hover{background:var(--orange);color:#000}
 body{padding-bottom:88px}
 
-/* Education follows one chronological row, with larger, aligned school marks. */
+/* Education shares the compact journey cards in chronological order. */
 .edu-grid{gap:16px;background:transparent;border:none;align-items:stretch}
 .edu-card{min-width:0;scroll-snap-align:start}
-.edu-degree{min-height:52px}
+.edu-card .journey-name{min-width:0}
+.edu-card .journey-logo-img{flex-shrink:0;max-width:100px;filter:grayscale(1) brightness(0) invert(.85)}
+.edu-card.journey-item{padding:20px;box-shadow:none}
 @media(max-width:768px){
   .edu-grid{grid-template-columns:repeat(3,minmax(270px,1fr));overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}
-  .edu-card{padding:24px}
 }

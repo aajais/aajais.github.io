@@ -1,3 +1,46 @@
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-400.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-500.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-600.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/ibm-plex-mono-700.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 600;
+  font-display: swap;
+  src: url(fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;border-radius:0!important}
 :root{--black:#000;--bg:#000;--orange:#ff8800;--green:#3dff91;--border:#262626;--text:#d8d8d8;--text-dim:#8f8f8f;--white:#fff;--mono:'IBM Plex Mono',monospace;--sans:'Inter',sans-serif;--fs-xs:12px;--fs-sm:14px;--fs-md:16px;--fs-lg:20px;--fs-xl:28px;--fs-2xl:40px;--fs-3xl:56px}
 html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--orange) #000}
@@ -168,7 +211,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(0,0,0,.92);
 .journey-item:hover::before{transform:translateX(140%)}
 .journey-years{font-family:var(--mono);font-size:13px;color:var(--orange);letter-spacing:.7px}
 .journey-brand{display:flex;align-items:center;gap:12px}
-.journey-logo-img{height:28px;max-width:140px;object-fit:contain;object-position:left center;filter:grayscale(100%) contrast(120%) brightness(1.04);transition:filter .22s ease,transform .22s ease}
+.journey-logo-img{width:auto;height:28px;max-width:140px;object-fit:contain;object-position:left center;filter:grayscale(100%) contrast(120%) brightness(1.04);transition:filter .22s ease,transform .22s ease}
 .journey-item:hover .journey-logo-img{filter:grayscale(30%) contrast(120%) brightness(1.08);transform:translateY(-1px)}
 .journey-logo-fallback{height:24px;min-width:40px;padding:0 10px;border:1px solid var(--border);display:grid;place-items:center;font:700 10px var(--mono);color:#cfcfcf;background:#0f0f0f}
 .journey-name{font:600 15px var(--mono);letter-spacing:.3px;color:#e6e6e6;text-transform:uppercase;line-height:1.3}
@@ -203,7 +246,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(0,0,0,.92);
 .skill-pill:hover{border-color:var(--orange);color:var(--orange)}
 .specialties-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);margin-top:32px}
 .specialty-card{background:var(--black);padding:24px}
-.specialty-card h4{font-family:var(--mono);font-size:14px;color:var(--green);margin-bottom:6px}
+.specialty-card h3{font-family:var(--mono);font-size:14px;color:var(--green);margin-bottom:6px}
 .specialty-card p{font-size:13px;color:var(--text-dim)}
 
 /* Projects */
@@ -281,7 +324,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(0,0,0,.92);
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1px;background:var(--border);border:1px solid var(--border)}
 .contact-item{background:var(--black);padding:24px;text-align:center;transition:background .2s}
 .contact-item:hover{background:#0a0a0a}
-.contact-item i{font-size:20px;color:var(--orange);margin-bottom:8px;display:block}
+.contact-item .icon{font-size:20px;color:var(--orange);margin-bottom:8px;display:block}
 .contact-item span{font-family:var(--mono);font-size:12px;color:var(--text-dim);display:block;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px}
 .contact-item a{font-family:var(--mono);font-size:13px}
 
@@ -406,3 +449,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .media-card{transition:border-color .25s ease,box-shadow .25s ease,transform .25s ease}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.media-card:hover{border-color:#7a4b1d;box-shadow:0 8px 26px rgba(0,0,0,.3);transform:translateY(-4px)}}
 @media(prefers-reduced-motion:reduce){.journey-item:hover{transform:none}}
+
+/* Prose links remain identifiable without relying on color. */
+p a{text-decoration:underline;text-underline-offset:.18em}
+.icon{display:inline-block;width:1em;height:1em;fill:currentColor;vertical-align:-.125em;flex-shrink:0}

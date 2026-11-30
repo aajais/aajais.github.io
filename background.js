@@ -5,7 +5,7 @@
   const ctx=canvas.getContext('2d');
   if(!ctx) return;
   const motion=matchMedia('(prefers-reduced-motion: reduce)');
-  let frame=null;
+  let frame=null,lastTime=0;
   let w,h,particles=[];
   const mouse={x:-9999,y:-9999,active:false};
 
@@ -45,9 +45,13 @@
   window.addEventListener('mousemove',(e)=>{mouse.x=e.clientX;mouse.y=e.clientY;mouse.active=true;});
   window.addEventListener('mouseleave',()=>{mouse.active=false;mouse.x=-9999;mouse.y=-9999;});
 
-  function draw(){
+  function draw(now){
     frame=null;
     if(motion.matches||document.hidden) return;
+    // Cap at 30 fps; scale movement to preserve the original drift speed.
+    if(now-lastTime<1000/30){frame=requestAnimationFrame(draw);return;}
+    const step=Math.min((now-lastTime)/(1000/60),3);
+    lastTime=now;
     ctx.clearRect(0,0,w,h);
 
     const N=particles.length;
@@ -64,8 +68,8 @@
         }
       }
 
-      p.x+=p.vx; p.y+=p.vy;
-      p.vx*=0.993; p.vy*=0.993;
+      p.x+=p.vx*step; p.y+=p.vy*step;
+      p.vx*=Math.pow(0.993,step); p.vy*=Math.pow(0.993,step);
       // Maintain a gentle ambient drift after mouse forces dissipate.
       const speed=Math.hypot(p.vx,p.vy);
       if(speed<0.12){

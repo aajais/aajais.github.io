@@ -52,3 +52,8 @@ Reviewed November 16, 2026. These are editorial source notes, not independent ve
 - All three Medium articles were confirmed by title and author through web retrieval after direct automated requests returned 403.
 - DenseNet201 DOI is registered to the correct paper and Aayush Jaiswal in Crossref; the publisher blocks automated retrieval with 403. Springer redirects through its cookie check. Retain these legitimate publication links rather than treating access restrictions as missing pages.
 - Restored the original full-page particle treatment, terminal typing, centered headings, and hover motion; keep these visual elements when making future content/SEO changes. Reduced-motion support remains required.
+
+## November 29, 2026 release
+- CoreWeave now labels Training Tuesdays Episode 6 as on-demand and explicitly invites visitors to watch it: https://coreweave.com/events/beyond-experiment-tracking-analyze-debug-and-automate-model-improvement . Card status and CTA updated accordingly.
+- Card images use generated responsive WebP derivatives; original event photos remain available through full-size links. Fonts are local Latin WOFF2 files under fonts/, with OFL licenses. Inline SVG icons are from Font Awesome 6.5.1, with license in images/FONT-AWESOME-LICENSE.txt.
+- Particle rendering capped at 30 fps with time-scaled drift to retain ambient movement.

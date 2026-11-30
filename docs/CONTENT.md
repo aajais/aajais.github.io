@@ -57,3 +57,5 @@ Reviewed November 16, 2026. These are editorial source notes, not independent ve
 - CoreWeave now labels Training Tuesdays Episode 6 as on-demand and explicitly invites visitors to watch it: https://coreweave.com/events/beyond-experiment-tracking-analyze-debug-and-automate-model-improvement . Card status and CTA updated accordingly.
 - Card images use generated responsive WebP derivatives; original event photos remain available through full-size links. Fonts are local Latin WOFF2 files under fonts/, with OFL licenses. Inline SVG icons are from Font Awesome 6.5.1, with license in images/FONT-AWESOME-LICENSE.txt.
 - Particle rendering capped at 30 fps with time-scaled drift to retain ambient movement.
+
+- Education: attended Delhi Public School, Vasant Kunj (user-confirmed November 29, 2026). Attendance dates and qualifications not supplied; omitted from the card.
